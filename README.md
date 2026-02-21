@@ -73,8 +73,18 @@ founder-voice-ghostwriter/
 ├── SKILL.md                 # Main skill instructions
 ├── references/
 │   └── voice-guide.md       # Detailed patterns & examples
+├── examples/                # Community adaptations
+│   └── physical-layer-writer/
 └── README.md
 ```
+
+## Community Examples
+
+Adaptations of Founder Voice Ghostwriter for specific domains and formats:
+
+- **[Physical Layer Writer](examples/physical-layer-writer/)** — Investigative systems analysis newsletter. Adds fixed post structure, fact check pipeline, risk scoring, and analytical voice profile. By [Alex Nikolaev](https://alexnik2.substack.com).
+
+Have your own adaptation? Open a PR to add it to `examples/`.
 
 ## About
 
